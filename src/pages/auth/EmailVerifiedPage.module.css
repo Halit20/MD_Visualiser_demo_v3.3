@@ -1,0 +1,133 @@
+.verifiedContainer {
+  width: 570px;
+  max-width: 100%;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0px 20px 60px rgba(0, 0, 0, 0.08);
+  padding: 60px;
+  text-align: center;
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from {
+      opacity: 0;
+      transform: translateY(20px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.logo img {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+  margin: 0 auto;
+  display: block;
+}
+
+.iconWrapper {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 32px;
+  animation: scaleIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.iconWrapper img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+@keyframes scaleIn {
+  from {
+      transform: scale(0);
+  }
+  to {
+      transform: scale(1);
+  }
+}
+
+.headerSection {
+  margin-bottom: 32px;
+}
+
+.headerSection h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  color: #1A1A1A;
+  letter-spacing: -0.342px;
+  margin-bottom: 12px;
+  line-height: normal;
+}
+
+.headerSection p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+  color: #666666;
+  line-height: 20px;
+  max-width: 410px;
+  margin: 0 auto;
+}
+
+.continueButton {
+  width: 100%;
+  max-width: 450px;
+  height: 45px;
+  background: linear-gradient(-85.11deg, rgb(239, 113, 10) 0.42%, rgb(255, 177, 113) 100.11%);
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0px 4px 16px rgba(239, 113, 10, 0.25);
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: white;
+  letter-spacing: -0.1596px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.continueButton::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s;
+}
+
+.continueButton:hover::before {
+  left: 100%;
+}
+
+.continueButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 8px 24px rgba(239, 113, 10, 0.35);
+}
+
+.continueButton:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 640px) {
+  .verifiedContainer {
+      padding: 40px 24px;
+  }
+
+  .headerSection h1 {
+      font-size: 24px;
+  }
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "sess_001",
+    "patient_id": "anon_1042",
+    "date": "2026-03-01",
+    "description": "Migraine & Left Arm",
+    "pain_type": "neuropathic",
+    "primary_class": "Neurological",
+    "active_regions_count": 3,
+    "trend": "improving",
+    "severity_level": "severe"
+  },
+  {
+    "id": "sess_002",
+    "patient_id": "anon_2291",
+    "date": "2026-03-02",
+    "description": "Right Leg Acute",
+    "pain_type": "inflammatory",
+    "primary_class": "Inflammatory",
+    "active_regions_count": 2,
+    "trend": "worsening",
+    "severity_level": "moderate"
+  },
+  {
+    "id": "sess_003",
+    "patient_id": "anon_5584",
+    "date": "2026-03-03",
+    "description": "Lumbar & Sacral Pain",
+    "pain_type": "musculoskeletal",
+    "primary_class": "Musculoskeletal",
+    "active_regions_count": 4,
+    "trend": "stable",
+    "severity_level": "mild"
+  }
+]

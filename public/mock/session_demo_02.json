@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.1",
+  "session_id": "sess_002",
+  "created_at": "2026-03-02T14:30:00Z",
+  "patient_anonymous_id": "anon_2291",
+  "condition": "Right Leg Acute",
+  "pain_type": "inflammatory",
+  "body_model": "front_back_v1",
+  "regions": [
+    "head",
+    "chest",
+    "stomach",
+    "left_arm",
+    "right_arm",
+    "left_leg",
+    "right_leg"
+  ],
+  "timeline": [
+    "Day 1",
+    "Day 3",
+    "Day 7"
+  ],
+  "metrics": {
+    "scale": "0-10",
+    "unit": "pain_intensity"
+  },
+  "frames": [
+    {
+      "timepoint": "Day 1",
+      "functional_score": 9,
+      "symptoms": ["swelling", "stiffness"],
+      "treatment": ["ice", "rest"],
+      "intensities": {
+        "right_leg": 9,
+        "stomach": 4
+      }
+    },
+    {
+      "timepoint": "Day 3",
+      "functional_score": 7,
+      "symptoms": ["swelling"],
+      "treatment": ["NSAID"],
+      "intensities": {
+        "right_leg": 7,
+        "stomach": 2
+      }
+    },
+    {
+      "timepoint": "Day 7",
+      "functional_score": 4,
+      "symptoms": ["stiffness"],
+      "treatment": ["NSAID", "light stretching"],
+      "intensities": {
+        "right_leg": 4,
+        "stomach": 0
+      }
+    }
+  ],
+  "derived": {
+    "overall_trend": "Moderate Improvement",
+    "relief_areas": ["right_leg", "stomach"]
+  },
+  "notes": "Acute lower extremity pain following sports injury."
+}

@@ -1,0 +1,452 @@
+.loginContainer {
+  width: 1142px;
+  max-width: 100%;
+  min-height: 700px;
+  height: auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0px 20px 60px rgba(0, 0, 0, 0.08);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+  position: relative;
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from {
+      opacity: 0;
+      transform: translateY(20px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+      opacity: 0;
+      transform: translateX(-40px);
+  }
+  to {
+      opacity: 1;
+      transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+      opacity: 0;
+      transform: translateX(40px);
+  }
+  to {
+      opacity: 1;
+      transform: translateX(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+      transform: translateY(0px);
+  }
+  50% {
+      transform: translateY(-8px);
+  }
+}
+
+/* LEFT SIDE */
+.leftSide {
+  padding: 60px;
+  background: white;
+  position: relative;
+  z-index: 2;
+  animation: slideInLeft 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.2s both;
+}
+
+.logo {
+  margin-bottom: 32px;
+  animation: fadeIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) 0.4s both;
+}
+
+.logo img {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.welcomeSection {
+  margin-bottom: 24px;
+  animation: fadeIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) 0.5s both;
+}
+
+.welcomeSection h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  color: #1A1A1A;
+  letter-spacing: -0.342px;
+  margin-bottom: 8px;
+  line-height: normal;
+}
+
+.welcomeSection p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+  color: #666666;
+  line-height: 20px;
+  max-width: 460px;
+}
+
+.formSection {
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.6s cubic-bezier(0.4,  0, 0.2, 1) 0.6s both;
+}
+
+.inputGroup {
+  margin-bottom: 20px;
+  animation: fadeIn 0.5s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+.inputGroup:nth-child(1) { animation-delay: 0.7s; }
+.inputGroup:nth-child(2) { animation-delay: 0.8s; }
+
+.inputLabel {
+  display: block;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  color: #1A1A1A;
+  letter-spacing: -0.1368px;
+  margin-bottom: 8px;
+}
+
+.inputWrapper {
+  position: relative;
+}
+
+.inputField {
+  width: 100%;
+  max-width: 450px;
+  height: 45px;
+  padding: 0 16px;
+  border: 1px solid #E8E5E3;
+  border-radius: 6px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+  color: #1A1A1A;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: white;
+}
+
+.inputField::placeholder {
+  color: #999999;
+  font-weight: 300;
+}
+
+.inputField:focus {
+  outline: none;
+  border-color: #EF710A;
+  box-shadow: 0 0 0 3px rgba(239, 113, 10, 0.1);
+}
+
+.inputField:hover {
+  border-color: #FFD4B3;
+}
+
+.passwordToggle {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  color: #666666;
+  opacity: 0.5;
+}
+
+.passwordToggle:hover {
+  color: #EF710A;
+  opacity: 1;
+}
+
+.passwordToggle svg {
+  width: 20px;
+  height: 20px;
+}
+
+.optionsRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4px;
+  margin-bottom: 20px;
+  animation: fadeIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) 0.9s both;
+}
+
+.rememberMe {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rememberMe input[type="checkbox"] {
+  width: 14px;
+  height: 15px;
+  border: 1px solid #E8E5E3;
+  border-radius: 4px;
+  cursor: pointer;
+  accent-color: #EF710A;
+}
+
+.rememberMe label {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+  color: #999999;
+  cursor: pointer;
+}
+
+.forgotPassword {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: #EF710A;
+  text-decoration: none;
+}
+
+.forgotPassword:hover {
+  text-decoration: underline;
+}
+
+.loginButton {
+  width: 100%;
+  max-width: 450px;
+  height: 45px;
+  background: linear-gradient(-85.11deg, rgb(239, 113, 10) 0.42%, rgb(255, 177, 113) 100.11%);
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0px 4px 16px rgba(239, 113, 10, 0.25);
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: white;
+  letter-spacing: -0.1596px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+  animation: fadeIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) 1s both;
+}
+
+.loginButton::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s;
+}
+
+.loginButton:hover::before {
+  left: 100%;
+}
+
+.loginButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 8px 24px rgba(239, 113, 10, 0.35);
+}
+
+.loginButton:active {
+  transform: translateY(0);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+  animation: fadeIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) 1.1s both;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #E8E5E3;
+}
+
+.divider span {
+  padding: 0 16px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 12px;
+  color: #999999;
+}
+
+.socialButtons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+  max-width: 450px;
+  animation: fadeIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) 1.2s both;
+}
+
+.socialButton {
+  height: 45px;
+  border: 1px solid #E8E5E3;
+  border-radius: 6px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #1A1A1A;
+  letter-spacing: -0.1596px;
+}
+
+.socialButton:hover {
+  border-color: #EF710A;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.socialButton img {
+  width: 20px;
+  height: 20px;
+}
+
+.signupText {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+  color: #999999;
+  margin-bottom: 20px;
+  max-width: 450px;
+  animation: fadeIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) 1.3s both;
+}
+
+.signupText a {
+  font-weight: 600;
+  color: #EF710A;
+  text-decoration: none;
+}
+
+.signupText a:hover {
+  text-decoration: underline;
+}
+
+.copyright {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 10px;
+  color: #999999;
+  max-width: 450px;
+  animation: fadeIn 0.6s cubic-bezier(0.4, 0, 0.2, 1) 1.4s both;
+}
+
+.copyright a {
+  font-weight: 600;
+  color: #EF710A;
+  text-decoration: none;
+}
+
+/* RIGHT SIDE */
+.rightSide {
+  background: linear-gradient(199.19deg, rgb(239, 113, 10) 9.95%, rgb(255, 177, 113) 119.79%);
+  border-radius: 0 20px 20px 0;
+  position: relative;
+  padding: 35px 51px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  animation: slideInRight 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.2s both;
+}
+
+.dashboardPreview {
+  background: linear-gradient(109.6deg, rgb(243, 238, 234) 22.85%, rgb(242, 223, 208) 13.02%, rgb(255, 248, 245) 2.95%, rgb(250, 252, 254) 100%);
+  border-radius: 20px;
+  box-shadow: 0px 0px 60px rgba(0, 0, 0, 0.25);
+  padding: 15px;
+  margin-bottom: 40px;
+  margin-top: 20px;
+  animation: fadeIn 0.8s cubic-bezier(0.4, 0, 0.2, 1) 1s both, float 3s ease-in-out 1.8s infinite;
+}
+
+.dashboardPreview img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.rightText {
+  color: white;
+}
+
+.rightText h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  letter-spacing: -0.342px;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.rightText p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 20px;
+  margin-top: 0;
+}
+
+.errorMessage {
+  background: #fee2e2;
+  color: #ef4444;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 1200px) {
+  .loginContainer {
+      grid-template-columns: 1fr;
+      width: 600px;
+  }
+
+  .rightSide {
+      display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .leftSide {
+      padding: 40px 24px;
+  }
+
+  .welcomeSection h1 {
+      font-size: 24px;
+  }
+}

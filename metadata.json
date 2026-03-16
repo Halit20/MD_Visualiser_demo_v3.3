@@ -1,0 +1,5 @@
+{
+  "name": "GIT MEDI",
+  "description": "Secure web platform for anonymized patient data upload and interactive body-based heatmap viewer showing pain progression and relief.",
+  "requestFramePermissions": []
+}

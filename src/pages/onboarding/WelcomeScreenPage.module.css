@@ -1,0 +1,223 @@
+.welcomeContainer {
+  width: 1178px;
+  max-width: 100%;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0px 20px 60px rgba(0, 0, 0, 0.08);
+  padding: 60px;
+  text-align: center;
+  position: relative;
+}
+
+.logoWrapper {
+  width: 114px;
+  height: 114px;
+  margin: 0 auto 40px;
+  background: linear-gradient(135deg, #FFB171 0%, #EF710A 100%);
+  border-radius: 24px;
+  box-shadow: 0 8px 24px rgba(239, 113, 10, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logoWrapper img {
+  width: 64px;
+  height: 64px;
+}
+
+.headerSection {
+  margin-bottom: 60px;
+}
+
+.headerSection h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 42px;
+  color: #1A1A1A;
+  letter-spacing: -0.4788px;
+  margin-bottom: 16px;
+  line-height: normal;
+}
+
+.headerSection p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+  color: #666666;
+  line-height: 20px;
+  max-width: 730px;
+  margin: 0 auto;
+}
+
+.cardsSection {
+  background: linear-gradient(180deg, rgba(232, 229, 227, 0.15) 0%, rgba(255, 255, 255, 0.15) 100%);
+  border-radius: 60px 60px 20px 20px;
+  padding: 60px 60px 40px;
+  margin: -40px -60px 0;
+}
+
+.featureCards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+.featureCard {
+  background: rgba(232, 229, 227, 0.1);
+  border: 1px solid #E8E5E3;
+  border-radius: 18px;
+  padding: 32px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  position: relative;
+  height: 210px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.featureCard:hover {
+  background: linear-gradient(-89.27deg, rgb(239, 113, 10) 0.42%, rgb(255, 177, 113) 100.11%);
+  border-color: transparent;
+  box-shadow: 0px 4px 16px rgba(239, 113, 10, 0.25);
+  transform: translateY(-4px);
+}
+
+.featureCard:hover h3,
+.featureCard:hover p {
+  color: white !important;
+}
+
+.cardIcon {
+  width: 72px;
+  height: 72px;
+  margin-bottom: 16px;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cardIcon img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.featureCard h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: #1A1A1A;
+  letter-spacing: -0.228px;
+  margin-bottom: 8px;
+  transition: color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.featureCard p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+  color: #666666;
+  line-height: 20px;
+  text-align: center;
+  max-width: 244px;
+  transition: color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.buttonsSection {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.btnPrimary {
+  width: 214px;
+  height: 45px;
+  background: linear-gradient(-87.67deg, rgb(239, 113, 10) 0.42%, rgb(255, 177, 113) 100.11%);
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0px 4px 16px rgba(239, 113, 10, 0.25);
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: white;
+  letter-spacing: -0.1596px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.btnPrimary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s;
+}
+
+.btnPrimary:hover::before {
+  left: 100%;
+}
+
+.btnPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 8px 24px rgba(239, 113, 10, 0.35);
+}
+
+.btnSecondary {
+  width: 214px;
+  height: 45px;
+  background: white;
+  border: 2px solid #E8E5E3;
+  border-radius: 6px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #1A1A1A;
+  letter-spacing: -0.1596px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btnSecondary:hover {
+  border-color: #EF710A;
+  color: #EF710A;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 1200px) {
+  .featureCards {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .cardsSection {
+    padding: 40px 24px;
+  }
+
+  .welcomeContainer {
+    padding: 40px 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .headerSection h1 {
+    font-size: 32px;
+  }
+
+  .buttonsSection {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btnPrimary,
+  .btnSecondary {
+    width: 100%;
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.1",
+  "session_id": "sess_003",
+  "created_at": "2026-03-03T11:15:00Z",
+  "patient_anonymous_id": "anon_5584",
+  "condition": "Lumbar & Sacral Pain",
+  "pain_type": "musculoskeletal",
+  "body_model": "front_back_v1",
+  "regions": [
+    "head",
+    "chest",
+    "stomach",
+    "left_arm",
+    "right_arm",
+    "left_leg",
+    "right_leg",
+    "cervical",
+    "thoracic",
+    "lumbar",
+    "sacral"
+  ],
+  "timeline": [
+    "Month 1",
+    "Month 2",
+    "Month 3",
+    "Month 4",
+    "Month 5"
+  ],
+  "metrics": {
+    "scale": "0-10",
+    "unit": "pain_intensity"
+  },
+  "frames": [
+    {
+      "timepoint": "Month 1",
+      "functional_score": 8,
+      "symptoms": ["stiffness", "cramps"],
+      "treatment": ["rest"],
+      "intensities": {
+        "lumbar": 8,
+        "sacral": 7,
+        "left_leg": 5
+      }
+    },
+    {
+      "timepoint": "Month 2",
+      "functional_score": 7,
+      "symptoms": ["stiffness"],
+      "treatment": ["physiotherapy"],
+      "intensities": {
+        "lumbar": 7,
+        "sacral": 6,
+        "left_leg": 4
+      }
+    },
+    {
+      "timepoint": "Month 3",
+      "functional_score": 5,
+      "symptoms": ["stiffness"],
+      "treatment": ["physiotherapy", "NSAID"],
+      "intensities": {
+        "lumbar": 5,
+        "sacral": 4,
+        "left_leg": 2
+      }
+    },
+    {
+      "timepoint": "Month 4",
+      "functional_score": 3,
+      "symptoms": [],
+      "treatment": ["physiotherapy"],
+      "intensities": {
+        "lumbar": 3,
+        "sacral": 2,
+        "left_leg": 1
+      }
+    },
+    {
+      "timepoint": "Month 5",
+      "functional_score": 1,
+      "symptoms": [],
+      "treatment": ["home exercises"],
+      "intensities": {
+        "lumbar": 1,
+        "sacral": 1,
+        "left_leg": 0
+      }
+    }
+  ],
+  "derived": {
+    "overall_trend": "Steady Recovery",
+    "relief_areas": ["lumbar", "sacral", "left_leg"]
+  },
+  "notes": "Chronic lower back pain radiating to left leg. Long-term physical therapy."
+}

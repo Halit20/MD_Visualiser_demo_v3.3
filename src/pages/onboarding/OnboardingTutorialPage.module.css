@@ -1,0 +1,185 @@
+.onboardingContainer {
+  width: 970px;
+  max-width: 100%;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0px 20px 60px rgba(0, 0, 0, 0.08);
+  padding: 60px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.skipTutorial {
+  position: absolute;
+  top: 60px;
+  right: 60px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: #1A1A1A;
+  letter-spacing: -0.1824px;
+  text-decoration: none;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.skipTutorial:hover {
+  color: #EF710A;
+}
+
+.slidesWrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.slidesContainer {
+  display: flex;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.slide {
+  min-width: 100%;
+  flex-shrink: 0;
+}
+
+.iconWrapper {
+  width: 314px;
+  height: 314px;
+  margin: 60px auto 60px;
+  background: linear-gradient(-89.51deg, rgb(239, 113, 10) 0.42%, rgb(255, 177, 113) 100.11%);
+  border-radius: 60px;
+  box-shadow: 0px 4px 16px rgba(239, 113, 10, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconWrapper img {
+  width: 160px;
+  height: 160px;
+  display: block;
+}
+
+.contentSection h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 42px;
+  color: #1A1A1A;
+  letter-spacing: -0.4788px;
+  margin-bottom: 16px;
+  line-height: normal;
+}
+
+.contentSection p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+  color: #666666;
+  line-height: 20px;
+  max-width: 552px;
+  margin: 0 auto 60px;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.progressDots {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+}
+
+.progressDots img {
+  height: 8px;
+  width: auto;
+  display: block;
+}
+
+.btnPrevious,
+.btnNext {
+  width: 150px;
+  height: 45px;
+  border-radius: 6px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: -0.1596px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btnPrevious {
+  background: white;
+  border: 2px solid #E8E5E3;
+  color: #1A1A1A;
+}
+
+.btnPrevious.disabled {
+  border-color: rgba(232, 229, 227, 0.3);
+  color: rgba(26, 26, 26, 0.2);
+  cursor: not-allowed;
+}
+
+.btnPrevious:not(.disabled):hover {
+  border-color: #EF710A;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.btnNext {
+  background: linear-gradient(-88.36deg, rgb(239, 113, 10) 0.42%, rgb(255, 177, 113) 100.11%);
+  border: none;
+  box-shadow: 0px 4px 16px rgba(239, 113, 10, 0.25);
+  color: white;
+}
+
+.btnNext:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 8px 24px rgba(239, 113, 10, 0.35);
+}
+
+.btnNext img,
+.btnPrevious img {
+  width: 12.518px;
+  height: 7.185px;
+}
+
+.btnPrevious.disabled img {
+  opacity: 0.2;
+}
+
+@media (max-width: 1024px) {
+  .onboardingContainer {
+    padding: 40px 24px;
+  }
+
+  .skipTutorial {
+    top: 40px;
+    right: 24px;
+  }
+
+  .contentSection h1 {
+    font-size: 32px;
+  }
+
+  .iconWrapper {
+    width: 240px;
+    height: 240px;
+  }
+
+  .iconWrapper img {
+    width: 120px;
+    height: 120px;
+  }
+}

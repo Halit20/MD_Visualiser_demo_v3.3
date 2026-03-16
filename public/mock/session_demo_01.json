@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.2",
+  "session_id": "sess_001",
+  "created_at": "2026-03-01T09:00:00Z",
+  "patient_anonymous_id": "anon_1042",
+  "condition": "Migraine & Left Arm",
+  "pain_type": "neuropathic",
+  "primary_class": "Neurological",
+  "secondary_classes": ["Pain-related", "Musculoskeletal"],
+  "body_model": "front_back_v2",
+  "regions": [
+    "head_frontal",
+    "head_occipital",
+    "neck_posterior",
+    "left_upper_arm",
+    "left_forearm",
+    "chest"
+  ],
+  "timeline": [
+    "Week 1 (Initial)",
+    "Week 2",
+    "Week 3",
+    "Week 4 (Current)"
+  ],
+  "metrics": {
+    "scale": "0-10",
+    "unit": "pain_intensity"
+  },
+  "frames": [
+    {
+      "timepoint": "Week 1 (Initial)",
+      "functional_score": 8,
+      "functional_interpretation": "Severe daily impact. Unable to perform routine tasks.",
+      "symptoms": ["throbbing", "numbness", "radiating pain"],
+      "new_symptoms": ["throbbing", "numbness", "radiating pain"],
+      "resolved_symptoms": [],
+      "active_descriptors": ["Sharp", "Throbbing", "Radiating"],
+      "treatment": ["NSAID"],
+      "intensities": {
+        "head_frontal": 8,
+        "head_occipital": 7,
+        "neck_posterior": 5,
+        "left_upper_arm": 6,
+        "left_forearm": 4,
+        "chest": 2
+      }
+    },
+    {
+      "timepoint": "Week 2",
+      "functional_score": 6,
+      "functional_interpretation": "Moderate functional limitation. Reduced work capacity.",
+      "symptoms": ["throbbing", "tingling"],
+      "new_symptoms": ["tingling"],
+      "resolved_symptoms": ["numbness"],
+      "active_descriptors": ["Throbbing", "Tingling"],
+      "treatment": ["NSAID", "physiotherapy"],
+      "intensities": {
+        "head_frontal": 6,
+        "head_occipital": 5,
+        "neck_posterior": 3,
+        "left_upper_arm": 4,
+        "left_forearm": 2,
+        "chest": 2
+      }
+    },
+    {
+      "timepoint": "Week 3",
+      "functional_score": 3,
+      "functional_interpretation": "Minimal limitation. Resuming normal activities.",
+      "symptoms": ["mild ache"],
+      "new_symptoms": [],
+      "resolved_symptoms": ["throbbing", "tingling"],
+      "active_descriptors": ["Dull ache"],
+      "treatment": ["physiotherapy"],
+      "intensities": {
+        "head_frontal": 3,
+        "head_occipital": 2,
+        "neck_posterior": 1,
+        "left_upper_arm": 2,
+        "left_forearm": 0,
+        "chest": 1
+      }
+    },
+    {
+      "timepoint": "Week 4 (Current)",
+      "functional_score": 1,
+      "functional_interpretation": "No significant limitation. Full capacity.",
+      "symptoms": [],
+      "new_symptoms": [],
+      "resolved_symptoms": ["mild ache"],
+      "active_descriptors": ["None"],
+      "treatment": ["physiotherapy"],
+      "intensities": {
+        "head_frontal": 1,
+        "head_occipital": 0,
+        "neck_posterior": 0,
+        "left_upper_arm": 0,
+        "left_forearm": 0,
+        "chest": 0
+      }
+    }
+  ],
+  "derived": {
+    "overall_trend": "Significant Improvement",
+    "relief_areas": ["head_frontal", "head_occipital", "left_upper_arm", "left_forearm", "neck_posterior"],
+    "burden_reduction": 85,
+    "active_zone_reduction": 83,
+    "peak_severity_reduction": 87
+  },
+  "data_quality": {
+    "source": "Patient Reported (PRO)",
+    "completeness": "High (100% visits logged)",
+    "confidence": "High"
+  },
+  "notes": "Patient presented with severe migraines and left arm radiating pain. Treatment plan initiated."
+}

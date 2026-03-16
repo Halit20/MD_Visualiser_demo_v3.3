@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-poppins: "Poppins", sans-serif;
+  --font-space: "Space Grotesk", sans-serif;
+
+  --color-med-bg: #F6F3F1;
+  --color-med-surface: #FFFFFF;
+  --color-med-surface-muted: #F0EDE9;
+  --color-med-border: #ECE7E3;
+  
+  --color-med-text: #1F1F1F;
+  --color-med-text-muted: #666666;
+  --color-med-text-light: #9A9A9A;
+  
+  --color-med-accent: #EE7B12;
+  --color-med-accent-secondary: #F5821F;
+  --color-med-accent-soft: #FFF1E5;
+  
+  --color-med-success: #10B981;
+  --color-med-success-soft: #D1FAE5;
+  
+  --color-med-sidebar: #FFFFFF;
+  --color-med-sidebar-surface: #F6F3F1;
+  --color-med-sidebar-text: #1F1F1F;
+  --color-med-sidebar-muted: #666666;
+}
+
+@layer utilities {
+  .instrument-panel {
+    @apply bg-white border border-[#ECE7E3] rounded-[20px] shadow-[0_2px_10px_rgba(0,0,0,0.02)] relative overflow-hidden;
+  }
+
+  .instrument-button {
+    @apply flex items-center justify-center gap-2 px-3 py-1.5 rounded-[12px] text-sm font-medium transition-all duration-200 border border-transparent text-[#666666];
+  }
+
+  .instrument-button:hover {
+    @apply bg-[#F6F3F1] border-[#ECE7E3] text-[#1F1F1F];
+  }
+
+  .instrument-button.active {
+    @apply bg-[#FFF1E5] text-[#EE7B12] border-[#EE7B12]/20 shadow-sm;
+  }
+  
+  .medical-pattern {
+    background-image: radial-gradient(#EE7B12 1px, transparent 1px);
+    background-size: 20px 20px;
+    opacity: 0.04;
+  }
+
+  .medical-grid-bg {
+    background-color: #F6F3F1;
+  }
+  
+  .scan-line {
+    display: none;
+  }
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+body {
+  background-color: #F6F3F1;
+  color: #1F1F1F;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #ECE7E3;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #DCD6D1;
+}
+
+
